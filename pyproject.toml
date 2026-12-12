@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-experiments-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI_experiments with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-experiments-offline"
+Upstream = "https://github.com/comfyanonymous/ComfyUI_experiments"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI_experiments (Offline)"
+Icon = ""
