@@ -1,4 +1,4 @@
-# ComfyUI\_experiments · 接线图册
+# Experiments · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -18,15 +18,7 @@
 
 工作流标识 `ModelSamplerTonemapNoiseTest`　·　菜单 `custom_node_experiments`
 
-```mermaid
-flowchart LR
-    N["ModelSamplerTonemapNoiseTest"]
-    A["model · MODEL<br/>multiplier · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ModelSamplerTonemapNoiseTest · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -40,15 +32,7 @@ flowchart LR
 
 工作流标识 `ReferenceOnlySimple`　·　菜单 `custom_node_experiments`
 
-```mermaid
-flowchart LR
-    N["ReferenceOnlySimple"]
-    A["model · MODEL<br/>reference · LATENT<br/>batch_size · INT"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ReferenceOnlySimple · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,15 +48,7 @@ flowchart LR
 
 工作流标识 `RescaleClassifierFreeGuidanceTest`　·　菜单 `custom_node_experiments`
 
-```mermaid
-flowchart LR
-    N["RescaleClassifierFreeGuidanceTest"]
-    A["model · MODEL<br/>multiplier · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RescaleClassifierFreeGuidanceTest · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,15 +62,7 @@ flowchart LR
 
 工作流标识 `TonemapNoiseWithRescaleCFG`　·　菜单 `custom_node_experiments`
 
-```mermaid
-flowchart LR
-    N["TonemapNoiseWithRescaleCFG"]
-    A["model · MODEL<br/>tonemap_multiplier · FLOAT<br/>rescale_multiplier · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TonemapNoiseWithRescaleCFG · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +77,7 @@ flowchart LR
 
 工作流标识 `ModelMergeBlockNumber`　·　菜单 `model/merging`
 
-```mermaid
-flowchart LR
-    N["ModelMergeBlockNumber"]
-    A["model1 · MODEL<br/>model2 · MODEL<br/>time_embed. · FLOAT<br/>label_emb. · FLOAT<br/>另有 28 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ModelMergeBlockNumber · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +121,7 @@ flowchart LR
 
 工作流标识 `ModelMergeSDXLDetailedTransformers`　·　菜单 `model/merging`
 
-```mermaid
-flowchart LR
-    N["ModelMergeSDXLDetailedTransformers"]
-    A["model1 · MODEL<br/>model2 · MODEL<br/>time_embed. · FLOAT<br/>label_emb. · FLOAT<br/>另有 872 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ModelMergeSDXLDetailedTransformers · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -1057,15 +1009,7 @@ flowchart LR
 
 工作流标识 `ModelMergeSDXLTransformers`　·　菜单 `model/merging`
 
-```mermaid
-flowchart LR
-    N["ModelMergeSDXLTransformers"]
-    A["model1 · MODEL<br/>model2 · MODEL<br/>time_embed. · FLOAT<br/>label_emb. · FLOAT<br/>另有 102 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ModelMergeSDXLTransformers · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
